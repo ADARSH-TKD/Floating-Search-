@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Float Search Notes",
+  "version": "1.0.0",
+  "description": "Sticky-note style floating Google search windows on any web page. Open as many as you like with a keyboard shortcut.",
+  "permissions": ["declarativeNetRequest", "scripting", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "New floating search note (Alt+Shift+S)" },
+  "commands": {
+    "new-note": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Open a new floating search note"
+    }
+  },
+  "content_scripts": [
+    { "matches": ["<all_urls>"], "js": ["content.js"], "run_at": "document_idle" }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["note.html"], "matches": ["<all_urls>"] }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "frame_rules", "enabled": true, "path": "rules.json" }]
+  }
+}

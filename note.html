@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { display: flex; flex-direction: column; font: 13px system-ui, -apple-system, Segoe UI, sans-serif; background: #fff6b8; }
+    body[data-theme="mint"] { background: #d9f7e6; }
+    body[data-theme="pink"] { background: #fde1ec; }
+    body[data-theme="blue"] { background: #dcebfc; }
+    form { display: flex; gap: 6px; padding: 8px; }
+    input {
+      flex: 1; min-width: 0; padding: 7px 10px; border: 1px solid rgba(0,0,0,.25);
+      border-radius: 6px; font-size: 14px; outline: none; background: #fff;
+    }
+    input:focus { border-color: #1a73e8; box-shadow: 0 0 0 2px rgba(26,115,232,.25); }
+    button {
+      padding: 0 10px; border: 1px solid rgba(0,0,0,.25); border-radius: 6px; background: #fff;
+      cursor: pointer; font-size: 14px;
+    }
+    button:hover { background: #f1f3f4; }
+    #hint { padding: 6px 14px; color: #555; line-height: 1.5; }
+    iframe { flex: 1; border: 0; background: #fff; display: none; }
+  </style>
+</head>
+<body>
+  <form id="f">
+    <input id="q" type="text" placeholder="Search Google…" autocomplete="off" autofocus>
+    <button type="submit" title="Search">Go</button>
+    <button type="button" id="ext" title="Open in a new tab">↗</button>
+  </form>
+  <div id="hint">Type a word or sentence and press Enter. Tip: select text on the page before pressing the shortcut to search it instantly.</div>
+  <iframe id="r"></iframe>
+  <script src="note.js"></script>
+</body>
+</html>
