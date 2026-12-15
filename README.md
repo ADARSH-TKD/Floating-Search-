@@ -7,7 +7,7 @@ A Chrome extension that opens **sticky-note style floating windows** on top of a
 - **Keyboard shortcut:** `Alt + Shift + S`
 - Select text on a page, press the shortcut, and it searches that text instantly
 
-<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/Recording%202026-12-15%20202403.gif" width="100%" height="300px">
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/floating.gif" width="100%" height="300px">
 
 ## 📦 Installation (from GitHub)
 
