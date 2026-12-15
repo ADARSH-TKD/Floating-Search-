@@ -21,7 +21,7 @@ This extension is not on the Chrome Web Store, so you install it manually in **D
 2. Click the green **`<> Code`** button.
 3. Click **Download ZIP**.
 
-![Click Code, then Download ZIP](screenshots/01-download-zip.png)
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/img1.png" width="100%" height="300px">
 
 ### Step 2: Unzip the file
 
@@ -31,7 +31,7 @@ This extension is not on the Chrome Web Store, so you install it manually in **D
 
 > ⚠️ **Do not delete or move this folder after installing.** Chrome loads the extension directly from it. If the folder disappears, the extension stops working.
 
-![Extracted folder](screenshots/02-extract-zip.png)
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/img2.png" width="100%" height="300px">
 
 Open the extracted folder and make sure you can see **`manifest.json`** directly inside it. If you only see another folder, open that one. The folder that contains `manifest.json` is the one you'll select in Step 5.
 
@@ -47,21 +47,21 @@ chrome://extensions
 
 (Or click the ⋮ menu → **Extensions** → **Manage Extensions**.)
 
-![Open chrome://extensions](screenshots/04-extensions-page.png)
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/img3.gif" width="100%" height="300px">
 
 ### Step 4: Turn on Developer mode
 
 Switch on the **Developer mode** toggle in the **top-right corner** of the page.
 
-![Enable Developer mode](screenshots/05-developer-mode.png)
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/img4.gif" width="100%" height="300px">
 
 ### Step 5: Load the extension
 
 1. Click **Load unpacked** (top-left).
 2. Select the folder that contains `manifest.json`.
-3. Click **Select Folder**.
+3. Click **Select Folder**.(C:\Users\HP\Downloads\New folder\Floating-Search--main\Floating-Search--main)
 
-![Click Load unpacked](screenshots/06-load-unpacked.png)
+<img src="https://github.com/ADARSH-TKD/ADARSH-TKD/blob/main/img4.gif" width="100%" height="300px">
 
 You should now see **Float Search Notes** in your list of extensions.
 
